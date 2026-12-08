@@ -154,11 +154,11 @@
     </g>
 
     <g font-family="ui-monospace,SFMono-Regular,&quot;SF Mono&quot;,Menlo,Consolas,monospace" font-size="13" letter-spacing="1.2">
-      <text x="72" y="330" fill="#7d8592">DAY JOB</text>
-      <text x="72" y="354" fill="#e8edf4">iOS @ Bayut · dubizzle · OLX</text>
-      <line x1="342" y1="318" x2="342" y2="358" stroke="#ffffff" stroke-opacity=".12"/>
-      <text x="366" y="330" fill="#7d8592">NIGHTS</text>
-      <text x="366" y="354" fill="#e8edf4">8 indie apps</text>
+      <text x="72" y="330" fill="#7d8592">PREVIOUSLY</text>
+      <text x="72" y="354" fill="#e8edf4">Bayut · dubizzle · OLX</text>
+      <line x1="300" y1="318" x2="300" y2="358" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="324" y="330" fill="#7d8592">ON THE APP STORE</text>
+      <text x="324" y="354" fill="#e8edf4">5 live · 3 in review</text>
     </g>
 
     <rect x=".5" y=".5" width="1199" height="419" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity=".1"/>

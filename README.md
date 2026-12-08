@@ -1,4 +1,4 @@
-<a href="https://zainnajamkhan.github.io/"><img src="assets/banner.svg" width="100%" alt="Zain Najam Khan: iOS engineer at Bayut, dubizzle and OLX, and indie developer with apps live on the App Store"></a>
+<a href="https://zainnajamkhan.github.io/"><img src="assets/banner.svg" width="100%" alt="Zain Najam Khan: iOS engineer and indie developer with apps live on the App Store, previously at Bayut, dubizzle and OLX"></a>
 
 <p align="center">
   <a href="https://zainnajamkhan.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d0f12?style=for-the-badge&logo=safari&logoColor=4a95ea" alt="Portfolio"></a>
@@ -48,12 +48,12 @@ Designed, built and shipped solo, from idea to App Store review.
   </tr>
 </table>
 
-## 💼 Day job
+## 💼 Previously
 
 **Software Engineer II at Dubizzle Labs**, on the Bayut, dubizzle and OLX iOS apps (UAE and Pakistan).
 
 - 🧠 **AI Smart Search.** Plain-English queries become real filtered searches through LLM tool calling, with a validation layer so a wrong answer never looks like a right one.
-- 🤖 **Agent workflows for three iOS teams.** Claude Code, MCP, skills, hooks and agent-driven refactors in CI.
+- 🤖 **Agent workflows for three iOS teams.** Set up Claude Code, MCP, skills, hooks and agent-driven refactors in CI.
 - ⚡ **Performance.** App freezes down 23% and dropped frames down 31% (p90) in a single release.
 - 📦 **TruEstimate™ Portfolio.** Led it end to end as a self-contained Swift package.
 
