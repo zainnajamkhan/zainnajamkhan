@@ -48,21 +48,6 @@ Designed, built and shipped solo, from idea to App Store review.
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/In_App_Review-Blinds_·_poker_blind_timer-1c1f24?style=flat-square&labelColor=ffb547" alt="In App Review: Blinds">
-  <img src="https://img.shields.io/badge/In_App_Review-Crumbly_·_sourdough_calculator-1c1f24?style=flat-square&labelColor=ffb547" alt="In App Review: Crumbly">
-  <img src="https://img.shields.io/badge/In_App_Review-Scrub_·_photo_metadata_remover-1c1f24?style=flat-square&labelColor=ffb547" alt="In App Review: Scrub">
-</p>
-
-## 🖥️ Building for the Mac
-
-| | |
-|---|---|
-| **Pulse** · *in development* | App Store Connect dashboard for macOS and iPhone: sales, conversion, keyword ranks, reviews and a morning briefing, with widgets. |
-| **[Orate](https://github.com/zainnajamkhan/orate)** | Hold a key, talk, and the words appear wherever your cursor is. On device, one payment, no account. |
-| **[Quiet](https://github.com/zainnajamkhan/quiet)** | macOS app and Safari extension that strips feeds, Shorts and recommendations from the sites you still need. |
-| **[Ambit](https://github.com/zainnajamkhan/ambit)** | Automatic time tracker that keeps every byte on your Mac and cannot phone home. |
-
 ## 💼 Day job
 
 **Software Engineer II at Dubizzle Labs**, on the Bayut, dubizzle and OLX iOS apps (UAE and Pakistan).
