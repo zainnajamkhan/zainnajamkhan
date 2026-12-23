@@ -1,81 +1,61 @@
-<a href="https://zainnajamkhan.github.io/"><img src="assets/banner.svg" width="100%" alt="Zain Najam Khan: iOS engineer and indie developer with apps live on the App Store, previously at Bayut, dubizzle and OLX"></a>
+<a href="https://zainnajamkhan.github.io/"><img src="assets/banner.svg" width="100%" alt="Zain Najam Khan: iOS engineer and indie developer with 8 apps live on the App Store, previously at Bayut, dubizzle and OLX"></a>
 
 <p align="center">
-  <a href="https://zainnajamkhan.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d0f12?style=for-the-badge&logo=safari&logoColor=4a95ea" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/zainnajamkhan/"><img src="https://img.shields.io/badge/LinkedIn-0d0f12?style=for-the-badge&logo=linkedin&logoColor=4a95ea" alt="LinkedIn"></a>
-  <a href="https://apps.apple.com/developer/id6826886985"><img src="https://img.shields.io/badge/App_Store-0d0f12?style=for-the-badge&logo=appstore&logoColor=4a95ea" alt="App Store developer page"></a>
-  <a href="https://zainnajamkhan.github.io/cv.pdf"><img src="https://img.shields.io/badge/CV-0d0f12?style=for-the-badge&logo=readdotcv&logoColor=4a95ea" alt="CV"></a>
+  <a href="https://zainnajamkhan.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/developer/id6826886985"><b>App Store</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/zainnajamkhan/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://zainnajamkhan.github.io/cv.pdf"><b>CV</b></a> &nbsp;·&nbsp;
+  <a href="mailto:zainnajam2424@gmail.com"><b>Email</b></a>
 </p>
 
-<br>
+I'm an iOS engineer. I worked on marketplace apps used across the UAE and Pakistan, and I design, build and ship my own apps solo.
 
-## 📱 On the App Store
+## On the App Store
 
-Designed, built and shipped solo, from idea to App Store review.
+Eight apps, all live. Tap one to open it.
 
-<table>
-  <tr>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6829249658"><img src="assets/icons/pip.svg" width="96" alt="Pip app icon"></a><br>
-      <b>Pip</b><br>
-      <sub>A tiny pet that grows from your time away from the screen.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6829249658">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6840986383"><img src="assets/icons/wideawake.svg" width="96" alt="Wide Awake app icon"></a><br>
-      <b>Wide Awake</b><br>
-      <sub>An alarm you can't sleep through. No snooze, only a wake-up mission.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6840986383">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6836490162"><img src="assets/icons/imsak.svg" width="96" alt="Imsak app icon"></a><br>
-      <b>Imsak</b><br>
-      <sub>Locks the app that steals your time until you read your next page of the Quran.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6836490162">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6826886983"><img src="assets/icons/nicfree.svg" width="96" alt="NicFree app icon"></a><br>
-      <b>NicFree</b><br>
-      <sub>Quit vapes and pouches. Counts free days, so a slip never resets you to zero.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6826886983">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6839285980"><img src="assets/icons/tabs.svg" width="96" alt="Tabs app icon"></a><br>
-      <b>Tabs</b><br>
-      <sub>Log headache medicine in two taps and see your monthly days at a glance.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6839285980">App Store ↗</a></sub>
-    </td>
-  </tr>
-</table>
-
-## 💼 Previously
-
-**Software Engineer II at Dubizzle Labs**, on the Bayut, dubizzle and OLX iOS apps (UAE and Pakistan).
-
-- 🧠 **AI Smart Search.** Plain-English queries become real filtered searches through LLM tool calling, with a validation layer so a wrong answer never looks like a right one.
-- 🤖 **Agent workflows for three iOS teams.** Set up Claude Code, MCP, skills, hooks and agent-driven refactors in CI.
-- ⚡ **Performance.** App freezes down 23% and dropped frames down 31% (p90) in a single release.
-- 📦 **TruEstimate™ Portfolio.** Led it end to end as a self-contained Swift package.
-
-## 🛠️ Toolbox
-
-<p>
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/SwiftUI-0d0f12?style=flat-square&logo=swift&logoColor=F05138" alt="SwiftUI">
-  <img src="https://img.shields.io/badge/UIKit-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="UIKit">
-  <img src="https://img.shields.io/badge/WidgetKit-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit">
-  <img src="https://img.shields.io/badge/Screen_Time_API-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="Screen Time API">
-  <img src="https://img.shields.io/badge/StoreKit-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="StoreKit">
-  <img src="https://img.shields.io/badge/CloudKit-0d0f12?style=flat-square&logo=icloud&logoColor=white" alt="CloudKit">
-  <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/OpenAI_API-0d0f12?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<p align="center">
+  <a href="https://apps.apple.com/app/id6829249658"><img src="assets/apps/pip.png" width="24%" alt="Pip, a screen time pet that grows on the time you spend off your feeds"></a>
+  <a href="https://apps.apple.com/app/id6840986383"><img src="assets/apps/wideawake.png" width="24%" alt="Wide Awake, a loud alarm clock that rings until you finish a mission"></a>
+  <a href="https://apps.apple.com/app/id6836490162"><img src="assets/apps/imsak.png" width="24%" alt="Imsak, which locks a distracting app until you read your next page of the Quran"></a>
+  <a href="https://apps.apple.com/app/id6826886983"><img src="assets/apps/nicfree.png" width="24%" alt="NicFree, for quitting vapes and nicotine pouches"></a>
+  <a href="https://apps.apple.com/app/id6839285980"><img src="assets/apps/tabs.png" width="24%" alt="Tabs, a migraine and pill tracker that logs a dose in two taps"></a>
+  <a href="https://apps.apple.com/app/id6841891503"><img src="assets/apps/blinds.png" width="24%" alt="Blinds, a poker tournament timer"></a>
+  <a href="https://apps.apple.com/app/id6841891841"><img src="assets/apps/crumbly.png" width="24%" alt="Crumbly, a sourdough calculator"></a>
+  <a href="https://apps.apple.com/app/id6841890191"><img src="assets/apps/scrub.png" width="24%" alt="Scrub, which removes hidden location and device data from photos"></a>
 </p>
 
-<br>
+| What's inside | Apps |
+|---|---|
+| **Screen Time API**: locks and unlocks other apps | Pip, Imsak |
+| **AlarmKit**: rings through silent mode | Wide Awake |
+| **HealthKit** | Pip, Tabs |
+| **Widgets** | Pip, Wide Awake, Imsak, NicFree, Tabs, Blinds |
+| **ImageIO**: checks every photo again after cleaning it | Scrub |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake-dark.svg">
-  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake.svg" width="100%">
-</picture>
+## Code you can read
+
+Most of my app code is private. These Mac projects are public, and none is released yet.
+
+<a href="https://github.com/zainnajamkhan/ambit"><img src="assets/ambit.png" width="100%" alt="Ambit: automatic time tracking for Mac"></a>
+
+**[Ambit](https://github.com/zainnajamkhan/ambit)** records what you worked on without a timer. Rules run backwards, so one written today also sorts last month. 160 tests.
+
+<a href="https://github.com/zainnajamkhan/quiet"><img src="assets/quiet.png" width="100%" alt="Quiet: a Mac app and Safari extension that hides feeds"></a>
+
+**[Quiet](https://github.com/zainnajamkhan/quiet)** hides feeds, Shorts and comments on six sites. Its Swift and JavaScript engines are tested against the same fixtures, so they can't drift apart. 185 tests.
+
+<a href="https://github.com/zainnajamkhan/orate"><img src="assets/orate.png" width="100%" alt="Orate: on-device dictation for Mac"></a>
+
+**[Orate](https://github.com/zainnajamkhan/orate)** is on-device dictation for macOS 26. In my tests, text was ready 0.09 to 0.16 seconds after I stopped feeding it speech.
+
+## Before this
+
+**Software Engineer II, Dubizzle Labs.** I worked on the Bayut, dubizzle and OLX iOS apps.
+
+- **AI Smart Search:** turned plain-English queries into real filtered searches. A validation layer drops invalid filters before the app applies them.
+- **Performance:** cut app freezes 23% and dropped frames 31% (p90) in one release.
+- **TruEstimate™ Portfolio:** led it end to end, as a self-contained Swift package.
+- **Agent workflows:** set up Claude Code, MCP and agent-driven refactors in CI for three iOS teams.
+
+**I work with** Swift 6, SwiftUI, UIKit, SwiftData, StoreKit 2, WidgetKit, CloudKit, Xcode Cloud and GitHub Actions.
