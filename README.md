@@ -36,3 +36,24 @@
 <img src="assets/work.svg" width="100%" alt="464 pull requests reviewed, 1,926 commits, app freezes down 23% and dropped frames down 31% at the 90th percentile in one release">
 
 I was a Software Engineer II on the Bayut, dubizzle and OLX iOS apps. I built **AI Smart Search**, which turns a plain-English sentence into a real filtered search. I led **TruEstimate™ Portfolio** end to end, and set up the **agent workflows** three iOS teams used.
+
+### Toolbox
+
+<p>
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/SwiftUI-0d0f12?style=flat-square&logo=swift&logoColor=F05138" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/UIKit-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="UIKit">
+  <img src="https://img.shields.io/badge/WidgetKit-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit">
+  <img src="https://img.shields.io/badge/Screen_Time_API-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="Screen Time API">
+  <img src="https://img.shields.io/badge/StoreKit-0d0f12?style=flat-square&logo=apple&logoColor=white" alt="StoreKit">
+  <img src="https://img.shields.io/badge/CloudKit-0d0f12?style=flat-square&logo=icloud&logoColor=white" alt="CloudKit">
+  <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/OpenAI_API-0d0f12?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake-dark.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake.svg" width="100%">
+</picture>
