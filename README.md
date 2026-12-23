@@ -1,63 +1,43 @@
-<a href="https://zainnajamkhan.github.io/"><img src="assets/banner.svg" width="100%" alt="Zain Najam Khan: iOS engineer and indie developer with apps live on the App Store, previously at Bayut, dubizzle and OLX"></a>
+<a href="https://zainnajamkhan.github.io/"><img src="assets/hero.png" width="100%" alt="Zain Najam Khan. I design, build and ship iPhone apps, solo."></a>
 
 <p align="center">
-  <a href="https://zainnajamkhan.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d0f12?style=for-the-badge&logo=safari&logoColor=4a95ea" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/zainnajamkhan/"><img src="https://img.shields.io/badge/LinkedIn-0d0f12?style=for-the-badge&logo=linkedin&logoColor=4a95ea" alt="LinkedIn"></a>
-  <a href="https://apps.apple.com/developer/id6826886985"><img src="https://img.shields.io/badge/App_Store-0d0f12?style=for-the-badge&logo=appstore&logoColor=4a95ea" alt="App Store developer page"></a>
-  <a href="https://zainnajamkhan.github.io/cv.pdf"><img src="https://img.shields.io/badge/CV-0d0f12?style=for-the-badge&logo=readdotcv&logoColor=4a95ea" alt="CV"></a>
+  <a href="https://zainnajamkhan.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/developer/id6826886985"><b>App Store</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/zainnajamkhan/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://zainnajamkhan.github.io/cv.pdf"><b>CV</b></a> &nbsp;·&nbsp;
+  <a href="mailto:zainnajam2424@gmail.com"><b>Email</b></a>
 </p>
 
-<br>
+### On the App Store
 
-## 📱 On the App Store
+<!-- apps -->
+<p>
+<a href="https://apps.apple.com/app/id6841890191"><img src="assets/tiles/6841890191.svg" width="32.8%" alt="Scrub: Remove Photo Metadata"></a>
+<a href="https://apps.apple.com/app/id6841891841"><img src="assets/tiles/6841891841.svg" width="32.8%" alt="Crumbly: Sourdough Calculator"></a>
+<a href="https://apps.apple.com/app/id6841891503"><img src="assets/tiles/6841891503.svg" width="32.8%" alt="Blinds: Poker Timer &amp; Clock"></a>
+<a href="https://apps.apple.com/app/id6839285980"><img src="assets/tiles/6839285980.svg" width="32.8%" alt="Tabs: Migraine &amp; Pill Tracker"></a>
+<a href="https://apps.apple.com/app/id6840986383"><img src="assets/tiles/6840986383.svg" width="32.8%" alt="Wide Awake: Loud Alarm Clock"></a>
+<a href="https://apps.apple.com/app/id6836490162"><img src="assets/tiles/6836490162.svg" width="32.8%" alt="Imsak: Quran App Blocker"></a>
+<a href="https://apps.apple.com/app/id6829249658"><img src="assets/tiles/6829249658.svg" width="32.8%" alt="Pip: Screen Time Pet &amp; Blocker"></a>
+<a href="https://apps.apple.com/app/id6826886983"><img src="assets/tiles/6826886983.svg" width="32.8%" alt="NicFree: Quit Nicotine Pouches"></a>
+</p>
+<!-- /apps -->
 
-Designed, built and shipped solo, from idea to App Store review.
+### Code you can read
 
-<table>
-  <tr>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6829249658"><img src="assets/icons/pip.svg" width="96" alt="Pip app icon"></a><br>
-      <b>Pip</b><br>
-      <sub>A tiny pet that grows from your time away from the screen.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6829249658">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6840986383"><img src="assets/icons/wideawake.svg" width="96" alt="Wide Awake app icon"></a><br>
-      <b>Wide Awake</b><br>
-      <sub>An alarm you can't sleep through. No snooze, only a wake-up mission.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6840986383">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6836490162"><img src="assets/icons/imsak.svg" width="96" alt="Imsak app icon"></a><br>
-      <b>Imsak</b><br>
-      <sub>Locks the app that steals your time until you read your next page of the Quran.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6836490162">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6826886983"><img src="assets/icons/nicfree.svg" width="96" alt="NicFree app icon"></a><br>
-      <b>NicFree</b><br>
-      <sub>Quit vapes and pouches. Counts free days, so a slip never resets you to zero.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6826886983">App Store ↗</a></sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://apps.apple.com/app/id6839285980"><img src="assets/icons/tabs.svg" width="96" alt="Tabs app icon"></a><br>
-      <b>Tabs</b><br>
-      <sub>Log headache medicine in two taps and see your monthly days at a glance.</sub><br>
-      <sub><a href="https://apps.apple.com/app/id6839285980">App Store ↗</a></sub>
-    </td>
-  </tr>
-</table>
+<p>
+<a href="https://github.com/zainnajamkhan/ambit"><img src="assets/ambit.png" width="32.8%" alt="Ambit: a Mac time tracker with no timer to start. 160 tests."></a>
+<a href="https://github.com/zainnajamkhan/quiet"><img src="assets/quiet.png" width="32.8%" alt="Quiet: a Mac app and Safari extension that hides feeds on six sites. 185 tests."></a>
+<a href="https://github.com/zainnajamkhan/orate"><img src="assets/orate.png" width="32.8%" alt="Orate: on-device dictation for macOS 26. Text in under 0.2 seconds."></a>
+</p>
 
-## 💼 Previously
+### Two years at Dubizzle Labs
 
-**Software Engineer II at Dubizzle Labs**, on the Bayut, dubizzle and OLX iOS apps (UAE and Pakistan).
+<img src="assets/work.svg" width="100%" alt="464 pull requests reviewed, 1,926 commits, app freezes down 23% and dropped frames down 31% at the 90th percentile in one release">
 
-- 🧠 **AI Smart Search.** Plain-English queries become real filtered searches through LLM tool calling, with a validation layer so a wrong answer never looks like a right one.
-- 🤖 **Agent workflows for three iOS teams.** Set up Claude Code, MCP, skills, hooks and agent-driven refactors in CI.
-- ⚡ **Performance.** App freezes down 23% and dropped frames down 31% (p90) in a single release.
-- 📦 **TruEstimate™ Portfolio.** Led it end to end as a self-contained Swift package.
+I was a Software Engineer II on the Bayut, dubizzle and OLX iOS apps. I built **AI Smart Search**, which turns a plain-English sentence into a real filtered search. I led **TruEstimate™ Portfolio** end to end, and set up the **agent workflows** three iOS teams used.
 
-## 🛠️ Toolbox
+### Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
@@ -73,9 +53,11 @@ Designed, built and shipped solo, from idea to App Store review.
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
-<br>
-
+<a href="https://zainnajamkhan.github.io/snake/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake-dark.svg">
   <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake.svg" width="100%">
 </picture>
+</a>
+
+<p align="center"><a href="https://zainnajamkhan.github.io/snake/"><b>Play it: steer the snake with your cursor</b></a></p>
