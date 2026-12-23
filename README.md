@@ -1,4 +1,4 @@
-<a href="https://zainnajamkhan.github.io/"><img src="assets/hero.svg" width="100%" alt="Zain Najam Khan. iOS engineer. I design, build and ship my own apps. Previously Bayut, dubizzle and OLX."></a>
+<a href="https://zainnajamkhan.github.io/"><img src="assets/hero.png" width="100%" alt="Zain Najam Khan. I design, build and ship iPhone apps, solo."></a>
 
 <p align="center">
   <a href="https://zainnajamkhan.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
@@ -12,15 +12,13 @@
 
 <!-- apps -->
 <p>
-<a href="https://apps.apple.com/app/id6829249658"><img src="assets/tiles/featured-6829249658.svg" width="32.8%" alt="Pip: Screen Time Pet &amp; Blocker"></a>
-<a href="https://apps.apple.com/app/id6840986383"><img src="assets/tiles/featured-6840986383.svg" width="32.8%" alt="Wide Awake: Loud Alarm Clock"></a>
-<a href="https://apps.apple.com/app/id6836490162"><img src="assets/tiles/featured-6836490162.svg" width="32.8%" alt="Imsak: Quran App Blocker"></a>
-</p>
-<p>
 <a href="https://apps.apple.com/app/id6841890191"><img src="assets/tiles/6841890191.svg" width="32.8%" alt="Scrub: Remove Photo Metadata"></a>
 <a href="https://apps.apple.com/app/id6841891841"><img src="assets/tiles/6841891841.svg" width="32.8%" alt="Crumbly: Sourdough Calculator"></a>
 <a href="https://apps.apple.com/app/id6841891503"><img src="assets/tiles/6841891503.svg" width="32.8%" alt="Blinds: Poker Timer &amp; Clock"></a>
 <a href="https://apps.apple.com/app/id6839285980"><img src="assets/tiles/6839285980.svg" width="32.8%" alt="Tabs: Migraine &amp; Pill Tracker"></a>
+<a href="https://apps.apple.com/app/id6840986383"><img src="assets/tiles/6840986383.svg" width="32.8%" alt="Wide Awake: Loud Alarm Clock"></a>
+<a href="https://apps.apple.com/app/id6836490162"><img src="assets/tiles/6836490162.svg" width="32.8%" alt="Imsak: Quran App Blocker"></a>
+<a href="https://apps.apple.com/app/id6829249658"><img src="assets/tiles/6829249658.svg" width="32.8%" alt="Pip: Screen Time Pet &amp; Blocker"></a>
 <a href="https://apps.apple.com/app/id6826886983"><img src="assets/tiles/6826886983.svg" width="32.8%" alt="NicFree: Quit Nicotine Pouches"></a>
 </p>
 <!-- /apps -->
