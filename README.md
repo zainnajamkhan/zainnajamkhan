@@ -53,7 +53,11 @@ I was a Software Engineer II on the Bayut, dubizzle and OLX iOS apps. I built **
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
+<a href="https://zainnajamkhan.github.io/snake/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake-dark.svg">
   <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/zainnajamkhan/zainnajamkhan/output/snake.svg" width="100%">
 </picture>
+</a>
+
+<p align="center"><a href="https://zainnajamkhan.github.io/snake/"><b>Play it: steer the snake with your cursor</b></a></p>
